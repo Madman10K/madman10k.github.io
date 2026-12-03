@@ -208,11 +208,12 @@ between 2018 and now with all skills I have gained as subpoints:
 ## My projects
 Here is a list of all my projects based on their topic, ranked by size and complexity in descending order:
 
-### Heapforge projects(launched products)
+### Heapforge projects
 I have launched the following projects as part of Heapforge:
 
 1. [Youyin](https://youyin.madladsquad.com) - a website for learning how to write in any writing system.
 1. [Heapforge WebReview](https://webreview.app) - review and comment on any document, file or website
+1. [Heapforge Sign](https://sign.heapforge.com) - easily sign a PDF with both graphical and cryptographic signatures
 1. [tiny.lol](https://tiny.lol) - a URL shortener and ephemeral file pasting service
 1. [lasso.domains](https://lasso.domains) - a domain auction aggregator and sniping tool
 1. [Schrift Studio](https://schrift.app) - a fully-featured font design toolkit for Windows, macOS, Linux + iOS and Android tablets
@@ -265,6 +266,12 @@ Applications:
 
 ### Web applications
 
+1. [webreview.app](https://webreview.app) - The website for Heapforge WebReview
+1. [Heapforge Sign](https://sign.heapforge.com) - The website for Heapforge Sign
+1. [Heapforge Reader](https://reader.heapforge.com) - The website for Heapforge Reader
+1. [Heapforge Journal](https://journal.heapforge.com) - The website for Heapforge Journal
+1. [Heapforge Markdown](https://markdown.heapforge.com) - The website for Heapforge Markdown
+1. [Heapforge HexEditor](https://hex.heapforge.com) - a hex editor for iOS, Android, macOS, Windows and Linux
 1. [YouyinWeb](https://github.com/MadLadSquad/YouyinWeb) - a website for learning how to write in any writing system. Hosted at <https://youyin.madladsquad.com>
 1. [tiny.lol](https://tiny.lol) - a URL shortener and ephemeral file pasting service
 1. [lasso.domains](https://lasso.domains) - a domain auction aggregator and sniping tool
@@ -279,8 +286,11 @@ Applications:
 
 ### Mobile/hybrid apps(web + mobile or desktop + mobile)
 
-1. Heapforge Reader - An ebook reading application for iOS, Android, macOS, Windows and Linux
-1. Heapforge Journal - A journalling application for iOS, Android and the web
+1. [Heapforge Reader](https://reader.heapforge.com) - An ebook reading application for iOS, Android, macOS, Windows and Linux
+1. [Heapforge Journal](https://journal.heapforge.com) - A journalling application for iOS, Android and the web
+1. [Heapforge Markdown](https://markdown.heapforge.com) - A markdown editor and viewer application for iOS, Android, Windows, Linux and macOS
+1. [Heapforge HexEditor](https://hex.heapforge.com) - A hex editor for Windows, Linux, macOS, iOS and Android
+1. [Heapforge Sign](https://sign.heapforge.com) - The document signing service has a web version + mobile and desktop versions for integrations with QES
 1. [Schrift Studio](https://schrift.app) - a fully-featured font design toolkit for Windows, macOS, Linux + iOS and Android tablets
 
 ### Flipper Zero
